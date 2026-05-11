@@ -1842,13 +1842,18 @@ video {
 
 .partners img {
   opacity: 1;
-  transition: 0.3s;
-  filter: grayscale(100);
+  transition: filter 0.3s;
+  filter: brightness(0) invert(1);
 }
 
 .partners img:hover {
   filter: none;
   opacity: 1;
+}
+
+.partners-original img,
+.partners-original img:hover {
+  filter: none;
 }
 
 .swiper-slide div{
@@ -1876,3 +1881,8 @@ video {
   font-weight: bold;
 }
 
+.faded-box{
+  background: rgba(6, 2, 79, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+}
